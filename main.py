@@ -20,7 +20,7 @@ from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandl
 # ───────────── Настройки (берутся из переменных окружения) ─────────────
 # ВАЖНО: токен больше НЕ лежит в коде. Задай его в настройках хостинга: BOT_TOKEN=...
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
-WEBAPP_URL = os.environ.get("WEBAPP_URL", "https://quest123.bothost.tech")
+WEBAPP_URL = os.environ.get("WEBAPP_URL", "https://NewYear_bot.tech")
 ADMIN_IDS = [int(x) for x in os.environ.get("ADMIN_IDS", "5237959867").split(",") if x.strip()]
 DEV = os.environ.get("DEV") == "1"  # режим проверки в обычном браузере (в проде не включать!)
 
